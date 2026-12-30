@@ -13,4 +13,6 @@ I'm a developer in San Salvador writing macOS kernel extensions, firmware tools,
 
 ## Links
 
-[**GitHub @tsuchinaka**](https://github.com/tsuchinaka) · [**@sokubit**](https://github.com/sokubit)
+[**@sokubit**](https://github.com/sokubit)
+[**@tsuchinaka on X**](https://x.com/tsuchinaka)
+[**@tsuchinaka on IG**](https://instagram.com/tsuchinaka)
